@@ -229,6 +229,9 @@ Owner: Phú. Report language: Vietnamese.
 - 2026-11-29 longstay — Staying a month in Da Lat (areas: centre / quieter villa streets / edges, view rooms in person, what to ask, monthly rates agreed with owner (no prices); normal day, Da Lat Market + neighbourhood markets, laundry by kilo; dry ~Dec–Apr / showers ~May–Nov; day trips; scooter 150,000 VND/day, week 1,050,000 VND, delivery + pick-up 2+ days; en "staying a month in Da Lat", vi "ở Đà Lạt 1 tháng", ru "Далат на месяц", zh "大叻旅居一个月", ko "달랏 한 달 살기"; links where-to-stay, dalatmarket, packing, weather, routes, lt-ev-nomads, lt-multiday; photos honda-vision-fleet-villa-delivery-dalat + evening-handover-honda-vision-dalat-center; cluster location; vi, en, zh, ru, ko — no id (Sunday))
 - 2026-11-29 lt-seniors — Long-tail: motorbike rental for older travellers (Vision lighter/lower vs Air Blade for two/hills, unhurried test ride, passenger habits, gentle days, hills/parking, delivery 2+ days, EV option; en "motorbike rental in Da Lat for older travellers", vi "thuê xe máy Đà Lạt cho người lớn tuổi", ru "аренда скутера в Далате для пожилых туристов", zh "大叻中老年人租摩托车", ko "중장년 여행자를 위한 달랏 오토바이 렌트"; links lt-vision, lt-airblade, lt-two, slowtravel, lt-ev-families, evrules; photos couple-black-air-blade-van-phu-shop + guests-helmets-honda-vision-van-phu-shop + honda-vision-handover-city-center-dalat; cluster bikes; vi, en, zh, ru, ko — no id (Sunday))
 
+- 2026-11-30 safety — Is Da Lat safe? Staying safe and well (cold nights ~10–15 °C, sun at ~1,500 m, rain/fog/hills on the road, phones & bags, everyday pitfalls: ask price, Grab/metered taxi, change, bottled water; waterfalls/lakes/hikes; emergency 113/114/115; general travel safety — the riding rules stay on the riding-safety page; en "is Da Lat safe", vi "du lịch Đà Lạt có an toàn không", ru "безопасно ли в Далате", zh "大叻安全吗", ko "달랏 여행 안전한가요"; links packing, lt-weather-check, riding, lt-nightride, waterfalls, lt-breakdown; photos honda-vision-air-blade-hillside-road-dalat + night-pickup-air-blade-van-phu-shop; cluster location; vi, en, zh, ru, ko — no id)
+- 2026-11-30 lt-vs-car — Long-tail: scooter rental or a car with driver for day trips (freedom, cost (only own price), comfort, parking, narrow lanes; trip by trip: centre, Cau Dat sunrise, Lang Biang, Elephant/Pongour, toddlers, groups, luggage/airport; mix: scooter + one car day, delivery 2+ days; tips for booking a car; no third-party prices; en "scooter rental or a car with driver in Da Lat", vi "thuê xe máy hay thuê ô tô có tài xế ở Đà Lạt", ru "скутер или машина с водителем в Далате", zh "大叻租摩托车还是包车", ko "달랏 오토바이 렌트 vs 기사 포함 차량", id "sewa motor atau sewa mobil plus sopir di Dalat" (+ prayer-stop tip, drive on the right); links caudat, waterfalls, kids, lt-groups, getaround; photos group-scooter-delivery-nguyen-trai-dalat (id hero indonesian-guests-hijab-scooters-van-phu) + couple-navy-air-blade-van-phu-shop; cluster bikes; vi, en, zh, ru, ko, id (Monday id article))
+
 - Spot guide pages (one per photo-map spot, long-tail: opening hours, entrance fee, how to get there by scooter, history, photo spots, FAQ) use the owner's own photos in `img/spots/<id>-*.webp`; first done: 2026-10-14 domainedemarie. Write the next ones only when the owner sends photos.
 
 ## Long-tail backlog — rental keywords (ONE per day, in addition to the daily travel article)
@@ -244,7 +247,6 @@ Purpose: rank for longer, less competitive rental searches in every language. Ru
 - [ ] lt-tet — Motorbike rental in Da Lat during Tết and holidays: book early (publish ~early Jan)
 - [ ] lt-christmas — Motorbike rental in Da Lat over Christmas and New Year (publish ~early Dec)
 
-- [ ] lt-vs-car — Scooter rental or a car with driver for day trips: honest comparison by trip type (no third-party prices)
 - [ ] lt-tall-riders — Which rental scooter for tall riders: Air Blade seat and legroom, test ride (no weight figures)
 - [ ] lt-overnight — Renting a motorbike for an overnight trip out of Da Lat and back: bike choice, packing, fuel, keeping the rental days (no invented routes)
 - [ ] lt-tanung-rent — Renting a motorbike for Ta Nung valley (Air Blade, no EV; link tanung, not duplicate it) (publish ~early Dec, after tanung)
@@ -278,7 +280,6 @@ Same rules as the long-tail backlog; link <a href="{EV}">…</a>, <a href="{HOME
 - [ ] lt-ev-tet — Electric scooter rental during Tết: book early, busy streets (publish ~mid Jan)
 
 ## Backlog (top = next) — daily calendar from 2026-10-14
-- [ ] 28/11 safety — Staying safe and well in Da Lat: cold nights, road safety, common tourist pitfalls, emergency numbers 113/114/115
 - [ ] 29/11 nextstop — Where to go after Da Lat: Nha Trang, Mui Ne, Buon Ma Thuot, Ho Chi Minh City (transport overview, no fares)
 - [ ] 30/11 xuanhuong — Xuan Huong Lake guide: walking loop, sunrise, flower garden, cafés, evening lights
 - [ ] 01/12 tanung — Ta Nung valley and Me Linh coffee garden: half-day ride west (Air Blade, no EV)
