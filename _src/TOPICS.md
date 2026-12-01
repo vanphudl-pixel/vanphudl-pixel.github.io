@@ -231,6 +231,8 @@ Owner: Phú. Report language: Vietnamese.
 
 - 2026-11-30 safety — Is Da Lat safe? Staying safe and well (cold nights ~10–15 °C, sun at ~1,500 m, rain/fog/hills on the road, phones & bags, everyday pitfalls: ask price, Grab/metered taxi, change, bottled water; waterfalls/lakes/hikes; emergency 113/114/115; general travel safety — the riding rules stay on the riding-safety page; en "is Da Lat safe", vi "du lịch Đà Lạt có an toàn không", ru "безопасно ли в Далате", zh "大叻安全吗", ko "달랏 여행 안전한가요"; links packing, lt-weather-check, riding, lt-nightride, waterfalls, lt-breakdown; photos honda-vision-air-blade-hillside-road-dalat + night-pickup-air-blade-van-phu-shop; cluster location; vi, en, zh, ru, ko — no id)
 - 2026-11-30 lt-vs-car — Long-tail: scooter rental or a car with driver for day trips (freedom, cost (only own price), comfort, parking, narrow lanes; trip by trip: centre, Cau Dat sunrise, Lang Biang, Elephant/Pongour, toddlers, groups, luggage/airport; mix: scooter + one car day, delivery 2+ days; tips for booking a car; no third-party prices; en "scooter rental or a car with driver in Da Lat", vi "thuê xe máy hay thuê ô tô có tài xế ở Đà Lạt", ru "скутер или машина с водителем в Далате", zh "大叻租摩托车还是包车", ko "달랏 오토바이 렌트 vs 기사 포함 차량", id "sewa motor atau sewa mobil plus sopir di Dalat" (+ prayer-stop tip, drive on the right); links caudat, waterfalls, kids, lt-groups, getaround; photos group-scooter-delivery-nguyen-trai-dalat (id hero indonesian-guests-hijab-scooters-van-phu) + couple-navy-air-blade-van-phu-shop; cluster bikes; vi, en, zh, ru, ko, id (Monday id article))
+- 2026-12-01 nextstop — Where to go after Da Lat (Nha Trang ~135–140 km/3.5–4 h, Mui Ne ~160 km/~4 h, Buon Ma Thuot ~200 km/4–5 h, HCMC ~300 km sleeper bus 6–8 h or ~1 h flight from Lien Khuong; Da Nang/Hoi An/Hanoi by domestic flight, check airlines; how to choose; ending the rental: 21:00, hotel pick-up 2+ days, Grab to bus office; no fares; en "where to go after Da Lat", vi "rời Đà Lạt đi đâu", ru "куда поехать после Далата", zh "离开大叻去哪儿", ko "달랏 다음 여행지"; links coffeefarms, getting, lt-return; photos family-air-blade-hotel-street-dalat + honda-vision-delivery-paperwork-dalat + guest-air-blade-hotel-evening-dalat; cluster location; vi, en, zh, ru, ko — no id (Tuesday))
+- 2026-12-01 lt-christmas — Long-tail: motorbike rental for Christmas and New Year (book early, same 150,000 VND price, 21:00 rental day → extra day for late evenings, delivery 2+ days, crowds/parking at the Cathedral on Tran Phu, Domaine de Marie, lake & Lam Vien (Flower Festival planned 19–31 Dec), cold nights, which bike, no drinking → Grab; en "motorbike rental in Da Lat for Christmas and New Year", vi "thuê xe máy Đà Lạt dịp Noel (và Tết Dương lịch)", ru "аренда байка в Далате на Рождество и Новый год", zh "大叻圣诞节和元旦租摩托车", ko "크리스마스·연말 달랏 오토바이 렌트"; links lt-booking, december, lt-nightride, EV; photos three-honda-vision-rental-dalat + guest-navy-air-blade-van-phu-shop; cluster bikes; vi, en, zh, ru, ko — no id)
 
 - Spot guide pages (one per photo-map spot, long-tail: opening hours, entrance fee, how to get there by scooter, history, photo spots, FAQ) use the owner's own photos in `img/spots/<id>-*.webp`; first done: 2026-10-14 domainedemarie. Write the next ones only when the owner sends photos.
 
@@ -245,7 +247,6 @@ Purpose: rank for longer, less competitive rental searches in every language. Ru
 - Internal links: add every new key to its cluster in `content/cluster.py` ("Read also" then shows cluster siblings first), and link 1–2 sibling articles in the body with <a href="{ART:<key>}">…</a>.
 - "Documents" topics: the ONLY documents are passport (foreigners) or CCCD/ID card (Vietnamese guests). Never mention any other document, licence or permit.
 - [ ] lt-tet — Motorbike rental in Da Lat during Tết and holidays: book early (publish ~early Jan)
-- [ ] lt-christmas — Motorbike rental in Da Lat over Christmas and New Year (publish ~early Dec)
 
 - [ ] lt-tall-riders — Which rental scooter for tall riders: Air Blade seat and legroom, test ride (no weight figures)
 - [ ] lt-overnight — Renting a motorbike for an overnight trip out of Da Lat and back: bike choice, packing, fuel, keeping the rental days (no invented routes)
@@ -280,12 +281,21 @@ Same rules as the long-tail backlog; link <a href="{EV}">…</a>, <a href="{HOME
 - [ ] lt-ev-tet — Electric scooter rental during Tết: book early, busy streets (publish ~mid Jan)
 
 ## Backlog (top = next) — daily calendar from 2026-10-14
-- [ ] 29/11 nextstop — Where to go after Da Lat: Nha Trang, Mui Ne, Buon Ma Thuot, Ho Chi Minh City (transport overview, no fares)
 - [ ] 30/11 xuanhuong — Xuan Huong Lake guide: walking loop, sunrise, flower garden, cafés, evening lights
 - [ ] 01/12 tanung — Ta Nung valley and Me Linh coffee garden: half-day ride west (Air Blade, no EV)
 - [ ] 02/12 markets — Neighbourhood markets beyond Da Lat Market: morning produce, flowers, how to shop
 - [ ] christmas — Da Lat in December: Christmas, cool weather, early cherry blossom (publish ~early Dec)
 - [ ] tet — Tết (Lunar New Year) in Da Lat: tips for travellers (publish ~early Jan)
+- [ ] 03/12 hotpot — Warm food for cold Da Lat nights: hot pot (lẩu gà lá é), grilled rice paper, soy milk and avocado ice cream (links food, nightmarket, bbq-map; no prices)
+- [ ] 04/12 claytunnel — Da Lat Clay Tunnel (Đường hầm đất sét) near Tuyen Lam: what it is, combining with the lake (no prices/hours)
+- [ ] 05/12 valleyoflove — Valley of Love (Thung lũng Tình yêu) and Da Thien Lake: what to expect, best time, parking
+- [ ] 06/12 cablecar — Robin Hill cable car to Truc Lam Monastery: the ride, views, parking the bike at one end (no prices/hours; link tuyenlam)
+- [ ] 07/12 lamvien — Lam Vien Square: the glass flower and artichoke buildings, evenings, nearby lake walk (link xuanhuong)
+- [ ] 08/12 lycee — Lycée Yersin (Da Lat Pedagogical College) and French-era school buildings: architecture walk (only well-established facts)
+- [ ] 09/12 bidoup — Bidoup–Nui Ba National Park by motorbike: the forest road, what you can see, weather and safety (Air Blade, no EV)
+- [ ] 10/12 baoloc — Bao Loc day trip from Da Lat: tea hills and waterfalls, long ride planning (Air Blade, no EV)
+- [ ] january — Da Lat in January: weather, cherry blossom start, before Tết (publish ~early Jan)
+- [ ] cherry — Cherry blossom (mai anh đào) in Da Lat: where and when (publish ~mid Jan)
 
 - Languages: 13 original + it, nl, km, lo, my via `content/_langs.py` (NEW/META); each new language needs `<l>.py`, `<l>_art.py`, `<l>_maps.py` (one MAPS entry per map module). Khmer, Lao and Myanmar texts await a native-speaker check.
 - PDFs: built with Chromium, then shrunk with ghostscript + qpdf (font subsets merged); CJK PDFs use fontsource Noto Sans SC/JP/KR (TrueType) instead of the system .ttc fonts, which Chromium embedded as large Type 3 fonts.
