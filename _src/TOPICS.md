@@ -237,6 +237,9 @@ Owner: Phú. Report language: Vietnamese.
 - 2026-12-02 lt-tall-riders — Long-tail: scooter rental for tall riders (Air Blade usually fits best, Vision more compact, Feliz II try it; 2-minute fit check knees/feet/arms/seat/mirrors/helmet size; two-up, comfort; no weight figures; en "scooter rental in Da Lat for tall riders", vi "thuê xe máy Đà Lạt cho người cao", ru "аренда скутера в Далате для высоких", zh "高个子在大叻租摩托车", ko "키 큰 사람을 위한 달랏 오토바이 렌트"; links lt-airblade, lt-vision, lt-checklist, evrules, lt-two; photos couple-black-air-blade-van-phu-shop + guest-checking-black-air-blade-van-phu + air-blade-handover-1-15-5-thong-thien-hoc; cluster bikes; vi, en, zh, ru, ko)
 - 2026-12-02 lt-ev-sunset — EV article: sunset in the city by electric scooter (sunset ~5:30–6:30 pm, lake, 3 Tháng 4 valley cafés, Domaine de Marie hills, rooftop cafés; passes → Air Blade + lt-sunset-ride; battery 2 batteries + swap 20,000 VND (no km), cold, lights, parking, 21:00; Vision on rainy days; en "sunset in Da Lat by electric scooter", vi "xe máy điện đi ngắm hoàng hôn Đà Lạt", ru "закат в Далате на электроскутере", zh "骑电动车看大叻日落", ko "전기 스쿠터로 달랏 일몰 보기"; links lt-sunset-ride, lt-ev-viewpoints, sunrise-sunset, lt-ev-battery, lt-ev-parking, evrules; photos vinfast-feliz-ii-handover-van-phu-shop + guest-black-vinfast-feliz-van-phu-shop + white-vinfast-feliz-guest-helmet-van-phu; cluster ev; vi, en, zh, ru, ko)
 - 2026-12-02 (EV backlog cleanup) removed lt-ev-return and lt-ev-extend: pure rental-intent topics that overlap the EV page / lt-return (EV keyword rule).
+- 2026-12-03 tanung — Ta Nung valley and Me Linh Coffee Garden: half-day ride west (~12–15 km, 30–40 min via Cam Ly, pass road, Me Linh terraces + civet note, valley views, dã quỳ Nov–Dec, half-day plan, option Elephant Falls/Linh An ~25–30 km; Air Blade, no EV; en "Ta Nung valley and Me Linh Coffee Garden", vi "Tà Nung vườn cà phê Mê Linh", ru "Та Нунг кофейный сад Ме Линь", zh "达农 Me Linh 咖啡园", ko "따눙 메린 커피 가든"; links evrules, coffeefarms, wildsunflower, waterfalls, passes; photos travellers-air-blade-cafe-dalat + guests-helmets-red-air-blade-van-phu + guest-black-air-blade-van-phu-shop; cluster location; vi/en/zh/ru/ko, no id)
+- 2026-12-03 lt-overnight — Long-tail: renting a motorbike for an overnight trip out of Da Lat and back (2+ rental days, 21:00 rule, 300,000 VND for 2 days, Air Blade, no EV (2 batteries, swap at shop), passport kept by shop vs hotel check-in → tell us when booking, fuel, pack light, arrive before dark; en "rent a motorbike in Da Lat for an overnight trip", vi "thuê xe máy Đà Lạt đi phượt qua đêm", ru "аренда байка в Далате для поездки с ночёвкой", zh "大叻租摩托车过夜骑行", ko "달랏 오토바이 렌트 1박 2일"; links lt-return, lt-multiday, lt-airblade, lt-ev-battery, parking-fuel, packing, lt-breakdown, lt-weather-check; photos group-travellers-air-blade-van-phu-shop + guest-blue-air-blade-van-phu-shop + guest-helmet-air-blade-hotel-dalat; cluster bikes; vi/en/zh/ru/ko, no id)
+- 2026-12-03 (long-tail backlog cleanup) removed lt-tanung-rent: the tanung article already covers bike choice and renting for Ta Nung (near-duplicate).
 
 - Spot guide pages (one per photo-map spot, long-tail: opening hours, entrance fee, how to get there by scooter, history, photo spots, FAQ) use the owner's own photos in `img/spots/<id>-*.webp`; first done: 2026-10-14 domainedemarie. Write the next ones only when the owner sends photos.
 
@@ -252,10 +255,18 @@ Purpose: rank for longer, less competitive rental searches in every language. Ru
 - "Documents" topics: the ONLY documents are passport (foreigners) or CCCD/ID card (Vietnamese guests). Never mention any other document, licence or permit.
 - [ ] lt-tet — Motorbike rental in Da Lat during Tết and holidays: book early (publish ~early Jan)
 
-- [ ] lt-overnight — Renting a motorbike for an overnight trip out of Da Lat and back: bike choice, packing, fuel, keeping the rental days (no invented routes)
-- [ ] lt-tanung-rent — Renting a motorbike for Ta Nung valley (Air Blade, no EV; link tanung, not duplicate it) (publish ~early Dec, after tanung)
 - [ ] lt-festival-rent — Motorbike rental during the Flower Festival 2026: book ahead, closed streets, parking (dates only as planned; link flower-festival-2026) (publish ~mid Dec)
 - [ ] lt-cherry-rent — Renting a motorbike for cherry blossom (mai anh đào) season (publish ~mid Jan)
+- [ ] lt-vision-vs-airblade — Honda Vision 110cc or Air Blade 125cc: which to rent in Da Lat for your plan (city vs passes, solo vs two-up, same price; links lt-vision, lt-airblade, not a copy of them)
+- [ ] lt-cold-riding — Renting a scooter in Da Lat's cold months: what to wear on the bike (layers, gloves, rain shell), cold dawn rides, warming breaks
+- [ ] lt-vs-tour — Rent a scooter or join a guided tour in Da Lat: honest pros and cons of riding yourself (no claims about tour companies, no third-party prices)
+- [ ] lt-hike-trailheads — Renting a scooter to reach hiking trailheads around Da Lat: parking at the start, what to leave on the bike, back before dark (links hikes)
+- [ ] lt-steep-streets — Riding a gas scooter on Da Lat's steep streets: hill starts, downhill braking, parking on slopes (gas-scooter version; not lt-ev-hills)
+- [ ] lt-last-day — Renting a scooter on your last day in Da Lat: return time vs bus/flight, luggage, return before 21:00, 1-day rentals at the shop
+- [ ] lt-outskirts — Renting a motorbike when you stay outside central Da Lat: delivery only in the centre (~3–4 km), getting to the shop by Grab, planning rides from the edge of town
+- [ ] lt-best-time — Best time of year and day to rent a motorbike in Da Lat: dry vs rainy season, morning rides, busy weekends and holidays (links weather)
+- [ ] lt-public-holidays — Motorbike rental in Da Lat on Vietnamese public holidays (30/4–1/5, 2/9): book ahead, crowds, parking (publish ~mid Apr)
+- [ ] lt-summer — Motorbike rental in Da Lat in the Vietnamese summer holidays: busy weeks, afternoon rain, booking early (publish ~mid May)
 
 ## Photos — owner's real photos (use them in every new article)
 - Library: `img/<name>.jpg` (EXIF/GPS stripped, ≤1200 px, ~150–240 KB; the build serves WebP copies of ~20–75 KB automatically). Alt texts in all languages: `content/photos.py` ALT[lang][name].
@@ -281,7 +292,6 @@ Same rules as the long-tail backlog; link <a href="{EV}">…</a>, <a href="{HOME
 - [ ] lt-ev-tet — Electric scooter rental during Tết: book early, busy streets (publish ~mid Jan)
 
 ## Backlog (top = next) — daily calendar from 2026-10-14
-- [ ] 01/12 tanung — Ta Nung valley and Me Linh coffee garden: half-day ride west (Air Blade, no EV)
 - [ ] 02/12 markets — Neighbourhood markets beyond Da Lat Market: morning produce, flowers, how to shop
 - [ ] christmas — Da Lat in December: Christmas, cool weather, early cherry blossom (publish ~early Dec)
 - [ ] tet — Tết (Lunar New Year) in Da Lat: tips for travellers (publish ~early Jan)
