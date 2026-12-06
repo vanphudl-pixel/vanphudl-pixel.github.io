@@ -33,7 +33,7 @@ def ya_org(l): return YANDEX_ORG_RU if l == "ru" else YANDEX_ORG
 def ya_name(l): return "Яндекс Карты" if l == "ru" else "Yandex Maps"
 
 C = {l: importlib.import_module(f"content.{l}").C for l in LANGS}
-from content.ev import EV
+from content.ev import EV, SWAP as EV_SWAP
 from content import seo_titles as _SEO
 from content.safety import SAFETY as SAFE, SAFETY_SLUG, SAFETY_PAGE
 def safety_path(l): return lang_root(l) + SAFETY_SLUG[l] + "/"
@@ -370,8 +370,9 @@ VIDEO_CID = {"10570931153699557351": "gA532ZVEENM",   # Domaine de Marie (Mai An
              "4046450182113774666": "sbj0q40Xq7w",    # Da Lat Cathedral (Chicken church)
              "ChIJgxSFnygTcTER6-xbx0o255o": "on6LKx_BZNo"}  # Don Bosco church (Salesian)
 EV_VIDEO = "vJebSgBDFOo"  # owner's Shorts of the electric-scooter fleet at the shop (uploaded 2026-10-28)
+SWAP_VIDEO = "4Z9cY6fVgvM"  # owner's Shorts: battery swap at the shop (owner sent 2026-12-06)
 VIDEO_ART = {"domainedemarie": "gA532ZVEENM", "lt-ev-foreigners": EV_VIDEO, "lt-ev-city": EV_VIDEO}
-VIDEO_DATE = {"gA532ZVEENM": "2026-10-14", "vJebSgBDFOo": "2026-10-28"}  # upload dates for VideoObject schema
+VIDEO_DATE = {"gA532ZVEENM": "2026-10-14", "vJebSgBDFOo": "2026-10-28", "4Z9cY6fVgvM": "2026-12-06"}  # upload dates for VideoObject schema
 VLBL = {"vi": "Xem video", "en": "Watch the video", "ru": "Смотреть видео", "zh": "观看视频", "ko": "영상 보기", "ja": "動画を見る", "th": "ดูวิดีโอ",
         "id": "Tonton video", "ms": "Tonton video", "de": "Video ansehen", "fr": "Voir la vidéo", "es": "Ver el vídeo", "he": "צפו בסרטון",
         "it": "Guarda il video", "nl": "Bekijk de video", "km": "មើលវីដេអូ", "lo": "ເບິ່ງວິດີໂອ", "my": "ဗီဒီယိုကြည့်ရန်"}
@@ -945,9 +946,16 @@ def page_ev(l):
     facts = "".join(f"<tr><td>{k}</td><td><b>{v}</b></td></tr>" for k, v in e["facts"])
     good = "".join(f"<li>{t}</li>" for t in e["good"])
     notes = "".join(f"<li>{t}</li>" for t in e["notes"])
-    faq = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in e["faq"])
+    sw = EV_SWAP.get(l)
+    fq = list(e["faq"])
+    if sw:  # battery-swap question goes right after the battery-range question
+        i = next((n + 1 for n, (q, a) in enumerate(fq) if re.search(r"20[.,\s]000", a)), len(fq))
+        fq.insert(i, (sw[2], sw[3]))
+    swap_sec = (f'<section id="doi-pin"><h2>{sw[0]}</h2>{vbox(l, SWAP_VIDEO, sw[0])}<p>{sw[1]}</p></section>' if sw
+                else f'<section>{vbox(l, SWAP_VIDEO, e["h1"])}</section>')
+    faq = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in fq)
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in e["faq"]]}
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in fq]}
     svc = {"@context": "https://schema.org", "@type": "Service", "name": e["h1"], "serviceType": "Electric scooter rental",
            "provider": {"@id": BASE + "#business"}, "areaServed": "Da Lat, Vietnam", "url": BASE + me,
            "offers": {"@type": "Offer", "price": "150000", "priceCurrency": "VND"}}
@@ -964,6 +972,7 @@ def page_ev(l):
  <section><h2>{e["h_good"]}</h2><ul class="checks">{good}</ul></section>
  <section><div class="gallery">{"".join(f'<img src="{pre}img/{n}.jpg" alt="{_esc(PHOTO_ALT.get(l, {}).get(n) or PHOTO_ALT["en"][n])}" loading="lazy" {img_wh(n)}>' for n in PHOTO_EV_GALLERY)}</div></section>
  <section><h2>{e["h_note"]}</h2><ul class="checks">{notes}</ul></section>
+ {swap_sec}
  <section><h2>{e["h_faq"]}</h2>{faq}</section>
  {rev_section(l, ("keziah", "peter", "jan"))}
  <section>{contact_box(l)}{cta_box(l, me)}</section>

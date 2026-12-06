@@ -454,3 +454,31 @@ import importlib as _il
 from content._langs import NEW as _NEWL
 for _l in _NEWL:
     EV[_l] = getattr(_il.import_module(f'content.{_l}'), 'EV_')
+
+# Battery-swap Shorts section (owner asked 2026-12-06, focus languages): (h2, text, faq question, faq answer)
+SWAP = {
+ "vi": ("Đổi pin xe máy điện như thế nào?",
+        "Pin yếu thì chạy xe về tiệm 1/15/5 Thông Thiên Học, thay pin đầy trong vài phút, 20.000 VND/lần. Tiệm mở 4:30–21:00.",
+        "Xe máy điện hết pin giữa đường thì làm sao?",
+        "Gọi 0944 081 101 hoặc chạy xe về tiệm 1/15/5 Thông Thiên Học để đổi pin đầy, 20.000 VND/lần. Xe có 2 pin, tổng khoảng 50–60 km, nên đi trong trung tâm Đà Lạt rất hiếm khi hết pin."),
+ "en": ("How to swap the battery",
+        "When the battery runs low, ride back to our shop at 1/15/5 Thong Thien Hoc for a full battery in a few minutes, 20,000 VND per swap. Open 4:30 AM – 9:00 PM.",
+        "What if the battery runs out on the road?",
+        "Call +84 944 081 101 or ride back to the shop at 1/15/5 Thong Thien Hoc for a full battery, 20,000 VND per swap. Each bike has 2 batteries (about 50–60 km in total), so in central Da Lat it rarely happens."),
+ "ru": ("Как заменить батарею",
+        "Когда заряд заканчивается, приезжайте в наш магазин (1/15/5 Thông Thiên Học): замена на полную батарею за несколько минут, 20 000 VND. Работаем с 4:30 до 21:00.",
+        "Что делать, если батарея села в дороге?",
+        "Позвоните +84 944 081 101 или приезжайте в магазин (1/15/5 Thông Thiên Học) за полной батареей — 20 000 VND за замену. На каждом байке 2 батареи (всего около 50–60 км), так что в центре Далата это бывает редко."),
+ "zh": ("如何更换电池",
+        "电量不足时，骑回 1/15/5 Thông Thiên Học 店内，几分钟即可换上满电电池，每次 20,000 VND。营业时间 4:30–21:00。",
+        "路上电池没电了怎么办？",
+        "拨打 +84 944 081 101，或骑回 1/15/5 Thông Thiên Học 店内换满电电池，每次 20,000 VND。每辆车配 2 块电池（共约 50–60 公里），在大叻市中心很少会没电。"),
+ "ko": ("배터리 교체 방법",
+        "배터리가 부족하면 1/15/5 Thông Thiên Học 매장으로 오세요. 몇 분 안에 완충 배터리로 교체해 드리며, 1회 20,000 VND입니다. 영업시간 4:30–21:00.",
+        "주행 중 배터리가 떨어지면 어떻게 하나요?",
+        "+84 944 081 101로 전화하거나 1/15/5 Thông Thiên Học 매장에서 완충 배터리로 교체하세요(1회 20,000 VND). 차량마다 배터리 2개(총 약 50–60km)라 달랏 시내에서는 거의 일어나지 않습니다."),
+ "id": ("Cara ganti baterai",
+        "Saat baterai lemah, kembali ke toko kami di 1/15/5 Thông Thiên Học untuk ganti baterai penuh dalam beberapa menit, 20.000 VND per kali. Buka 04.30–21.00.",
+        "Bagaimana jika baterai habis di jalan?",
+        "Hubungi +84 944 081 101 atau kembali ke toko di 1/15/5 Thông Thiên Học untuk ganti baterai penuh, 20.000 VND per kali. Setiap motor punya 2 baterai (total sekitar 50–60 km), jadi di pusat Da Lat jarang terjadi."),
+}
