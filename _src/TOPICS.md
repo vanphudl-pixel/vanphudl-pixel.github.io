@@ -264,6 +264,9 @@ Owner: Phú. Report language: Vietnamese.
 - 2026-12-11 lt-practice-route — Long-tail: practice riding a scooter in Da Lat, your first 30 minutes (test ride + fit + controls at the shop, 0–10 min start/straight/stop on a quiet street (ask us which), 10–20 min slopes: uphill, hill start with rear brake, downhill braking in intervals, turns/U-turns, 20–30 min easy traffic, keep right; weekday mornings, not in rain/after dark, no alcohol; not ready → short rides, passenger, Grab; en "practice riding a scooter in Da Lat", vi "tập chạy xe máy ở Đà Lạt", ru "первый раз на скутере в Далате: как потренироваться", zh "大叻第一次骑摩托车怎么练习", ko "달랏 오토바이 처음 연습"; links lt-vision, lt-steep-streets, lt-first-time, lt-checklist, HOME; photos hero honda-vision-girls-helmets-dalat + guests-helmets-honda-vision-van-phu-shop; cluster bikes; vi/en/zh/ru/ko, no id (overlaps id lt-first-time))
 - 2026-12-11 (long-tail backlog) added lt-passenger-tips and lt-lost-key (distinct intents; others considered overlapped existing articles).
 
+- 2026-12-12 baoloc — Bao Loc day trip from Da Lat by motorbike (~110 km / 2.5–3 h each way on QL20 via Prenn Pass, Lien Khuong, Duc Trong, Di Linh; heavy buses/trucks, don't continue down Bao Loc Pass; Bao Loc ~800–900 m, tea (B'Lao) + silk; Tam Chau tea hills, Dambri Falls ~20 km from centre (tickets at gate), Linh Quy Phap An pagoda; day plan 6:00 out / 14:00 back / home before dark, overnight option; Air Blade, no EV (2 batteries, swap at the shop 20,000 VND), fuel in Da Lat + Di Linh/Bao Loc, afternoon rain May–Nov, no night riding; en "Bao Loc day trip from Da Lat by motorbike", vi "đi Bảo Lộc từ Đà Lạt bằng xe máy", ru "Бао Лок из Далата на байке", zh "从大叻骑摩托车去保禄一日游", ko "달랏에서 오토바이로 바오록 당일치기"; links coffeefarms, passes, lt-overnight, lt-ev-battery, lt-weather-check, lt-breakdown, ROUTES, HOME; photos hero van-phu-shop-early-pickup-air-blade + guest-navy-air-blade-van-phu-shop; cluster location; vi/en/zh/ru/ko, no id (Saturday))
+- 2026-12-12 lt-passenger-tips — Long-tail: riding as a passenger on a scooter in Da Lat (helmet included for both, clothes, bags, footrests; get on/off from the left — Honda exhaust on the right, exhaust stays hot; hold waist or grab rail not shoulders, feet on pegs, knees; lean with the bike, uphill lean forward, downhill brace, sit still at stops; tap signals, no one-handed filming, breaks; Air Blade for two on hills, Vision in centre, EV max 2 riders <130 kg; en "riding as a passenger on a scooter in Da Lat", vi "kinh nghiệm ngồi sau xe máy khi đi Đà Lạt", ru "как ездить пассажиром на скутере в Далате", zh "大叻摩托车后座乘客须知", ko "달랏 오토바이 뒷자리 타는 법"; links lt-helmet, lt-steep-streets, lt-vision-vs-airblade, lt-two, HOME; photos hero friends-air-blade-van-phu-gate + couple-air-blade-dalat-center-street; cluster bikes; vi/en/zh/ru/ko, no id)
+
 - Spot guide pages (one per photo-map spot, long-tail: opening hours, entrance fee, how to get there by scooter, history, photo spots, FAQ) use the owner's own photos in `img/spots/<id>-*.webp`; first done: 2026-10-14 domainedemarie. Write the next ones only when the owner sends photos.
 
 ## Long-tail backlog — rental keywords (ONE per day, in addition to the daily travel article)
@@ -282,7 +285,6 @@ Purpose: rank for longer, less competitive rental searches in every language. Ru
 - [ ] lt-cherry-rent — Renting a motorbike for cherry blossom (mai anh đào) season (publish ~mid Jan)
 - [ ] lt-public-holidays — Motorbike rental in Da Lat on Vietnamese public holidays (30/4–1/5, 2/9): book ahead, crowds, parking (publish ~mid Apr)
 - [ ] lt-summer — Motorbike rental in Da Lat in the Vietnamese summer holidays: busy weeks, afternoon rain, booking early (publish ~mid May)
-- [ ] lt-passenger-tips — Riding as a passenger on a rented scooter in Da Lat: getting on and off, where to hold, feet and the hot exhaust, leaning with the rider on hills (links lt-two, lt-steep-streets)
 - [ ] lt-lost-key — Lost the key or can't find where you parked your rented scooter in Da Lat: what to do, how to avoid it (pin the parking spot, keep the gửi xe ticket; links lt-breakdown, parking-fuel)
 
 ## Photos — owner's real photos (use them in every new article)
@@ -309,7 +311,6 @@ Same rules as the long-tail backlog; link <a href="{EV}">…</a>, <a href="{HOME
 
 ## Backlog (top = next) — daily calendar from 2026-10-14
 - [ ] tet — Tết (Lunar New Year) in Da Lat: tips for travellers (publish ~early Jan)
-- [ ] 10/12 baoloc — Bao Loc day trip from Da Lat: tea hills and waterfalls, long ride planning (Air Blade, no EV)
 - [ ] january — Da Lat in January: weather, cherry blossom start, before Tết (publish ~early Jan)
 - [ ] cherry — Cherry blossom (mai anh đào) in Da Lat: where and when (publish ~mid Jan)
 - [ ] 11/12 cathedral — Da Lat Cathedral ("Chicken Church") and the streets around it: architecture, visiting respectfully during Mass, parking, combining with the market (only well-established facts)
