@@ -483,3 +483,6 @@ for _k, _v in {"lt-ev-delivery": [(-1, "white-vinfast-feliz-ii-hotel-delivery-da
                "lt-hotel-vs-shop": [(-1, "guest-white-honda-vision-hotel-dalat")],
                "lt-airblade": [(1, "three-air-blade-125cc-van-phu-fleet")]}.items():
     INLINE.setdefault(_k, []).extend(_v)
+# Owner 2026-12-14: new Feliz II photos added to the EV page gallery (villa-hotel photo with a visible hotel name and other cars' plates left out)
+EV_GALLERY += ["white-vinfast-feliz-ii-hotel-delivery-dalat", "black-vinfast-feliz-ii-handover-shop-yard", "guest-white-vinfast-feliz-ii-rental-sign",
+               "guest-red-vinfast-feliz-ii-villa-dalat", "black-vinfast-feliz-ii-van-phu-shop-yard"]
