@@ -2,9 +2,9 @@
 (newest first), then the newest other articles. Add every new article key to the right cluster."""
 CLUSTERS = {
     # Group 1 — no cash deposit & quick paperwork
-    "procedure": ["lt-rest-stops", "lt-sun", "lt-glasses", "lt-tricky-junctions", "lt-muddy-bike", "lt-daily-check", "lt-minor-fall", "lt-book-for-others", "lt-security", "lt-hotel-parking", "lt-nodeposit", "lt-procedure", "lt-sameday", "lt-documents", "lt-booking", "lt-checklist", "lt-reliable", "lt-first-time", "lt-foreigners", "lt-return", "lt-breakdown", "lt-included", "lt-navigation", "lt-solo-female", "lt-nightride", "lt-language", "lt-damage", "lt-helmet", "lt-shop-directions", "lt-backpack-storage", "lt-hotel-vs-shop", "lt-lost-key"],
+    "procedure": ["lt-horn-signals", "lt-rest-stops", "lt-sun", "lt-glasses", "lt-tricky-junctions", "lt-muddy-bike", "lt-daily-check", "lt-minor-fall", "lt-book-for-others", "lt-security", "lt-hotel-parking", "lt-nodeposit", "lt-procedure", "lt-sameday", "lt-documents", "lt-booking", "lt-checklist", "lt-reliable", "lt-first-time", "lt-foreigners", "lt-return", "lt-breakdown", "lt-included", "lt-navigation", "lt-solo-female", "lt-nightride", "lt-language", "lt-damage", "lt-helmet", "lt-shop-directions", "lt-backpack-storage", "lt-hotel-vs-shop", "lt-lost-key"],
     # Group 2 — early opening / cloud hunting / sunrise
-    "early": ["tet", "cloudhunt", "caudat", "lt-early", "lt-caudat-early", "langbiang", "pinkgrass", "november", "sunrise-sunset", "danhia", "december", "hikes"],
+    "early": ["january", "tet", "cloudhunt", "caudat", "lt-early", "lt-caudat-early", "langbiang", "pinkgrass", "november", "sunrise-sunset", "danhia", "december", "hikes"],
     # Group 3 — electric scooters
     "ev": ["lt-ev-eastlakes", "lt-ev-vs-bicycle", "lt-ev-crazyhouse", "evrules", "lt-ev-foreigners", "lt-ev-experience", "lt-ev-city", "lt-ev-price", "lt-ev-battery", "lt-ev-couples",
            "lt-ev-beginners", "lt-ev-cafes", "lt-ev-night", "lt-ev-rain", "lt-ev-vs-grab", "lt-ev-eco", "lt-ev-parking",
